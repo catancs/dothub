@@ -3,7 +3,7 @@
 This deploys dothub to **one** AWS EC2 instance: the app runs directly under
 systemd, SQLite and bundle archives live on the instance disk, and Caddy
 provides the reverse proxy with automatic HTTPS. No RDS, no S3, no custom VPC,
-no nginx/certbot. Design rationale: `docs/superpowers/specs/2026-07-03-deploy-lean-aws-design.md`.
+no nginx/certbot.
 
 ## 1. What gets created
 
